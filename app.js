@@ -4,10 +4,10 @@ document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',
 const sh=document.querySelector('#schoolname'),text=document.querySelector('#poster-school');if(sh&&text){sh.addEventListener('input',()=>{text.textContent=sh.value.trim()||'Informační materiál pro žáky a rodiče'})}
 const btn=document.querySelector('#print-poster');if(btn){btn.addEventListener('click',()=>{document.body.classList.add('poster-print');window.print();document.body.classList.remove('poster-print')})}
 
-const currency = new Intl.NumberFormat('cs-CZ', {
+const currency = new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-GB' : 'cs-CZ', {
   style: 'currency', currency: 'CZK', minimumFractionDigits: 0, maximumFractionDigits: 2
 });
-const currencyFractional = new Intl.NumberFormat('cs-CZ', {style:'currency', currency:'CZK', minimumFractionDigits:2, maximumFractionDigits:2});
+const currencyFractional = new Intl.NumberFormat(document.documentElement.lang === 'en' ? 'en-GB' : 'cs-CZ', {style:'currency', currency:'CZK', minimumFractionDigits:2, maximumFractionDigits:2});
 const formatTuition = amount => (Number.isInteger(amount) ? currency : currencyFractional).format(amount);
 const aidChoices = document.querySelectorAll('input[name="aid"]');
 function updateTuition() {
