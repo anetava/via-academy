@@ -5,16 +5,18 @@ const sh=document.querySelector('#schoolname'),text=document.querySelector('#pos
 const btn=document.querySelector('#print-poster');if(btn){btn.addEventListener('click',()=>{document.body.classList.add('poster-print');window.print();document.body.classList.remove('poster-print')})}
 
 const currency = new Intl.NumberFormat('cs-CZ', {
-  style: 'currency', currency: 'CZK', maximumFractionDigits: 0
+  style: 'currency', currency: 'CZK', minimumFractionDigits: 0, maximumFractionDigits: 2
 });
+const currencyFractional = new Intl.NumberFormat('cs-CZ', {style:'currency', currency:'CZK', minimumFractionDigits:2, maximumFractionDigits:2});
+const formatTuition = amount => (Number.isInteger(amount) ? currency : currencyFractional).format(amount);
 const aidChoices = document.querySelectorAll('input[name="aid"]');
 function updateTuition() {
   const selected = document.querySelector('input[name="aid"]:checked');
   if (!selected) return;
-  const tuition = 29900;
+  const tuition = 37990;
   const grant = tuition * Number(selected.value) / 100;
-  document.getElementById('tuition-final').textContent = currency.format(tuition - grant);
-  document.getElementById('tuition-aid').textContent = currency.format(grant);
+  document.getElementById('tuition-final').textContent = formatTuition(tuition - grant);
+  document.getElementById('tuition-aid').textContent = formatTuition(grant);
 }
 aidChoices.forEach(option => option.addEventListener('change', updateTuition));
 if (aidChoices.length) window.addEventListener('pageshow', updateTuition);
