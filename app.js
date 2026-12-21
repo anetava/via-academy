@@ -13,7 +13,7 @@ const aidChoices = document.querySelectorAll('input[name="aid"]');
 function updateTuition() {
   const selected = document.querySelector('input[name="aid"]:checked');
   if (!selected) return;
-  const tuition = 37990;
+  const tuition = 19000;
   const grant = tuition * Number(selected.value) / 100;
   document.getElementById('tuition-final').textContent = formatTuition(tuition - grant);
   document.getElementById('tuition-aid').textContent = formatTuition(grant);

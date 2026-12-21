@@ -263,3 +263,6 @@ a.text-link{overflow-wrap:anywhere}
 
 /* Partner link for professional progression */
 .via-next-grid .via-next-status{display:inline-block;margin-bottom:8px}.via-next-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;background:#ffcf21;color:#0c2644!important;padding:9px 14px;font-size:.88rem;font-weight:800;text-decoration:none}.via-next-link:hover,.via-next-link:focus-visible{background:#fff;text-decoration:underline}.via-next-partner{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:1px solid var(--border);border-left:4px solid #ffcf21;padding:16px 18px;margin:0 0 16px}.via-next-partner strong{color:var(--navy)}.via-next-partner a{margin-left:auto;font-weight:750;color:var(--navy);text-decoration:underline;text-underline-offset:3px}.via-next-partner small{display:block;color:var(--muted);font-size:.83rem;margin-top:3px}@media(max-width:680px){.via-next-partner a{margin-left:0}}@media print{.via-next-link{display:none!important}.via-next-partner{break-inside:avoid}}
+
+/* Keep the expanded pathway headline balanced in the existing hero. */
+.hero-copy h1.via-path-title{font-size:clamp(2.4rem,4.15vw,4.65rem);line-height:1.04;letter-spacing:-.045em}
