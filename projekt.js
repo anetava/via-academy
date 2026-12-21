@@ -77,7 +77,7 @@
     show('finding', reserve >= target ? 'Rezervu pokryješ i bez partnera.' :
       (balance >= target ? 'Rezerva závisí na partnerovi. ' : '') +
       'Pro rezervu 100 000 Kč bez partnera potřebuješ ušetřit ' + money(target - reserve) + '.');
-    show('question', !offer ? 'Jak odpovíš partnerovi? Nejdřív si v části LL.B. vyber postup.' :
+    show('question', !offer ? 'Jak odpovíš partnerovi? Nejdřív si v části Smlouva vyber postup.' :
       balance < 0 ? 'Který výdaj snížíš jako první, abys pokryl/a chybějících ' + money(-balance) + '?' : offer.question);
     show('negotiate', offer ? 'Upravit dohodu' : 'Vybrat odpověď');
   }

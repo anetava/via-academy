@@ -266,3 +266,6 @@ a.text-link{overflow-wrap:anywhere}
 
 /* Keep the expanded pathway headline balanced in the existing hero. */
 .hero-copy h1.via-path-title{font-size:clamp(2.4rem,4.15vw,4.65rem);line-height:1.04;letter-spacing:-.045em}
+
+/* VIA Business School: preserve the existing palette and card system. */
+.via-dba-criteria{margin:20px 0;padding:16px 20px;background:#fff;border:1px solid var(--border);border-left:4px solid var(--yellow);color:var(--ink)}.via-dba-criteria>div{padding-top:16px}.via-dba-criteria h3{font-size:1.13rem;margin:10px 0}.via-dba-criteria li{margin-block:5px}.via-dba-criteria .small-note{margin-top:12px}.program.law h3{font-size:clamp(2.8rem,5vw,4.7rem)}@media print{.via-dba-criteria{break-inside:auto}.via-dba-criteria summary{display:none}}
