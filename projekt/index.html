@@ -1,129 +1,130 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="cs">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your First Startup – podnikání a řízení | VIA 180</title><link rel="icon" type="image/svg+xml" href="/assets/brand.svg?v=2">
-  <meta name="description" content="Rozděl virtuální milion, rozhodni o nabídce na využití nahrávek a obhaj svůj první startup v simulaci VIA 180.">
-  <meta name="theme-color" content="#0c2644">
-  <link rel="stylesheet" href="/style.css?v=16">
-  <link rel="stylesheet" href="/projekt.css?v=9">
-  <script defer src="/app.js"></script>
-  <script defer src="/projekt.js?v=16"></script>
-<link rel="canonical" href="https://via.academy/projekt/"><script>if(["/projekt.html","/projekt/index.html"].includes(location.pathname)){try{history.replaceState(null,"","/projekt/"+location.search+location.hash)}catch(e){}}</script></head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Your First Startup – podnikání a řízení | VIA 180</title><link href="/assets/brand.svg?v=2" rel="icon" type="image/svg+xml"/>
+<meta content="Rozděl virtuální milion, rozhodni o nabídce na využití nahrávek a obhaj svůj první startup v simulaci VIA 180." name="description"/>
+<meta content="#0c2644" name="theme-color"/>
+<link href="/style.css?v=16" rel="stylesheet"/>
+<link href="/projekt.css?v=9" rel="stylesheet"/>
+<script defer="" src="/app.js"></script>
+<script defer="" src="/projekt.js?v=16"></script>
+<link href="https://via.academy/projekt/" rel="canonical"/><script>if(["/projekt.html","/projekt/index.html"].includes(location.pathname)){try{history.replaceState(null,"","/projekt/"+location.search+location.hash)}catch(e){}}</script></head>
 <body class="project-page">
 <a class="skip" href="#ukazka">Přeskočit na úlohu</a>
 <header class="header">
-  <div class="shell header-inner">
-    <a class="brand" href="/" aria-label="VIA Academy – úvod"><img class="brand-mark" src="/assets/via-academy.svg" width="222" height="70" alt="VIA Academy"></a>
-    <a href="/#experience" class="text-link">Zpět na VIA Experience</a>
-    <a href="/brozura/" class="button button-yellow">Studijní brožura</a>
-  </div>
+<div class="shell header-inner">
+<a aria-label="VIA Academy – úvod" class="brand" href="/"><img alt="VIA Academy" class="brand-mark" height="70" src="/assets/via-academy.svg" width="222"/></a>
+<a class="text-link" href="/#experience">Zpět na VIA Experience</a>
+<a class="button button-yellow" href="/brozura/">Studijní brožura</a>
+</div>
 </header>
 <main>
-  <section class="workshop shell" id="ukazka" aria-labelledby="startup">
-    <div class="startup-intro">
-      <div class="startup-art"><img alt="Dva studenti zkoušejí pracovní pohovor před telefonem" src="/assets/via-startup.webp" width="1536" height="1024" fetchpriority="high"></div>
-      <div class="startup-copy">
-        <p class="eyebrow"><span class="line"></span> VIA 180 · Your First Startup</p>
-        <h1 id="startup">Pohovor<br>nanečisto.</h1>
-        <p>Jak odpovíš na otázku „Proč máme vybrat právě tebe?“ Tvoje aplikace Nanečisto umožní studentům nahrát si odpověď a získat zpětnou vazbu od AI.</p>
-        <p>Na vývoj máš 180 dní a virtuální milion. Zkus si vést firmu i vyjednat první smlouvu.</p>
-        <a class="text-link light" href="#cesta">Jak bude probíhat VIA 180</a>
-      </div>
-    </div>
-    <div class="workbench">
-      <div class="switch" aria-label="Část simulace" role="group">
-        <button type="button" aria-pressed="true" aria-controls="rozpocet" data-task="rozpocet"><b>BBA</b> Rozpočet</button>
-        <button type="button" aria-pressed="false" aria-controls="dohoda" data-task="dohoda"><b>BBA</b> Smlouva</button>
-        <button type="button" aria-pressed="false" aria-controls="finale" data-task="finale"><b>Finále</b></button>
-      </div>
-      <section id="rozpocet" class="task">
-        <h2>Jak rozdělíš 1 000 000 Kč?</h2>
-        <p>Provoz aplikace na šest měsíců stojí <b>200 000 Kč</b>. Naplánuj vývoj a propagaci tak, aby ti i bez partnera zůstalo <b>100 000 Kč</b> na úpravy po testování.</p>
-        <div class="knob">
-          <label for="dev">Vývoj prototypu</label><output id="devSum" for="dev"></output>
-          <input id="dev" type="range" min="300000" max="750000" step="25000" value="550000">
-          <div class="limits"><span>300 000 Kč</span><span>750 000 Kč</span></div>
-        </div>
-        <div class="knob">
-          <label for="promo">Propagace</label><output id="promoSum" for="promo"></output>
-          <input id="promo" type="range" min="50000" max="350000" step="25000" value="200000">
-          <div class="limits"><span>50 000 Kč</span><span>350 000 Kč</span></div>
-        </div>
-        <div class="tally" aria-live="polite" aria-atomic="true">
-          <div class="tally-row"><span>Celkové náklady<b id="expenses"></b></span><span id="outcome"><span id="balanceLabel"></span><b id="margin"></b></span></div>
-          <p id="advice"></p>
-        </div>
-        <div class="change-task">
-          <button type="button" class="text-link" id="restore">Původní hodnoty</button>
-          <button type="button" class="button button-dark" data-go="dohoda">Vyjednat smlouvu</button>
-        </div>
-      </section>
-      <section id="dohoda" class="task" hidden>
-        <h2>Kolik stojí důvěra uživatelů?</h2>
-        <p>Technologická firma nabízí <b>250 000 Kč</b> za přístup k nahrávkám z pohovorů. Porovnej dva texty, než se rozhodneš.</p>
-        <div class="clues">
-          <div><span>Slib v aplikaci</span>„Nahrávku použijeme jen pro tvou zpětnou vazbu. Poté ji smažeme.“</div>
-          <div><span>Návrh smlouvy</span>„Partner smí uchovat nahrávky dva roky a trénovat na nich vlastní AI.“</div>
-        </div>
-        <fieldset class="decision">
-          <legend>Co navrhneš svému týmu?</legend>
-          <label><input type="radio" name="choice" value="accept"><span>Podepsat za 250 000 Kč a předat původní nahrávky bez jmen.</span></label>
-          <label><input type="radio" name="choice" value="counter"><span>Nabídnout za 100 000 Kč uměle vytvořené ukázky bez dat uživatelů.</span></label>
-          <label><input type="radio" name="choice" value="decline"><span>Odmítnout nabídku a spustit aplikaci bez partnera.</span></label>
-        </fieldset>
-        <div class="case-result" id="case-result" aria-live="polite" aria-atomic="true" hidden>
-          <strong id="verdict"></strong><p id="reason"></p>
-        </div>
-        <div class="change-task">
-          <button type="button" class="text-link" id="retry">Zrušit volbu</button>
-          <button type="button" class="button button-dark" data-go="finale">Před porotu</button>
-        </div>
-      </section>
-      <section id="finale" class="task" hidden>
-        <h2>Obhájíš svůj plán?</h2>
-        <p id="plan"></p>
-        <div class="tally" aria-live="polite">
-          <div class="tally-row"><span>Výdaje<b id="total"></b></span><span>Od partnera<b id="deal"></b></span><span><span id="resultLabel"></span><b id="result"></b></span></div>
-          <p id="finding"></p>
-        </div>
-        <div class="case-result"><strong>Otázka poroty</strong><p id="question"></p></div>
-        <p class="pitch">Zkus odpovědět nahlas za 30 sekund. Použij jedno číslo z rozpočtu a jednu konkrétní větu ze smlouvy.</p>
-        <div class="change-task">
-          <button type="button" class="text-link" data-go="rozpocet">Upravit rozpočet</button>
-          <button type="button" class="button button-dark" id="negotiate" data-go="dohoda">Upravit dohodu</button>
-        </div>
-      </section>
-      <noscript>Pro interaktivní simulaci zapni JavaScript. Při vývoji za 500 000 Kč, propagaci za 200 000 Kč a provozu za 200 000 Kč zbude rezerva 100 000 Kč.</noscript>
-    </div>
-  </section>
-  <p class="shell small-note model-note">Nanečisto je fiktivní startup. Peníze, smlouva i reakce partnera jsou součástí simulace. Žádné peníze se nevyplácejí. Nic nenahráváš a volby zůstávají v prohlížeči.</p>
-  <section id="cesta" class="narrow section">
-    <p class="eyebrow navy"><span class="line"></span> VIA 180 · plán projektu</p>
-    <h2>Od prvního nápadu na pódium v Praze</h2>
-    <p class="lead-text">V programu si vybereš vlastní problém. Plánujeme propojit studenty BBA podle zájmů a dovedností. Společně vytvoříte prototyp, každý obhájí svou část.</p>
-    <ol class="project-stages">
-      <li><div><b>Leden</b><h3>Najdi první uživatele</h3></div><p>Promluv si s pěti lidmi, kterým chceš pomoct. Zjisti, co už vyzkoušeli a proč jim to nestačí. Podle odpovědí si s týmem vyberte jednu funkci, kterou otestujete.</p></li>
-      <li><div><b>Únor a březen</b><h3>Postavte prototyp</h3></div><p>V BBA vytvoříš značku, rozpočet a nabídku pro první zákazníky. V rámci obchodního práva navrhneš, jak chránit práci týmu, vyjednáš podmínky s partnerem a prověříš rizika použití AI.</p></li>
-      <li><div><b>Duben a květen</b><h3>Nech lidi testovat</h3></div><p>Dej prototyp do rukou prvnímu uživateli. Kde se zastaví? Uprav produkt i podmínky a změnu zaznamenej do <a class="text-link" href="/brozura/#passport">portfolia</a>. V květnu mají přednost školní zkoušky.</p></li>
-      <li><div><b>Červen · plánované finále v Praze</b><h3>Přesvědč porotu</h3></div><p>Před odbornou porotou předvedeš prototyp a odpovíš na otázky o penězích i pravidlech. Ukaž, co se po testování změnilo a jak jsi k výsledku přispěl/a. Termín, místo a složení poroty upřesníme.</p></li>
-    </ol>
-    <div class="ai-lab" id="ai-tym">
-      <p class="eyebrow"><span class="line"></span> Tvůj AI tým</p>
-      <h2>Pět rolí pro AI. Rozhoduješ ty.</h2>
-      <p>Tady jsou ukázky zadání pro plánované asistenty. Přístup k nástrojům připravujeme. Do AI zadávej jen smyšlené příklady bez osobních údajů.</p>
-      <details><summary>Strategie</summary><p>„Připrav pět otázek pro někoho, kdo má před prvním pohovorem.“ Vyškrtni ty, které už naznačují odpověď.</p></details>
-      <details><summary>Finance</summary><p>„Jak snížit náklady o 50 000 Kč bez omezení testování?“ Návrh přepočítej v simulaci a zvaž, čeho se vzdáš.</p></details>
-      <details><summary>Právo a dohody</summary><p>„Najdi rozpor mezi naším slibem a návrhem partnera. Navrhni novou větu do smlouvy.“ Porovnej výsledek s oběma texty a zkontroluj, na které nahrávky se vztahuje.</p></details>
-      <details><summary>Marketing</summary><p>„Napiš dvě pozvánky k vyzkoušení prototypu pro maturanty.“ Otestuj, které sdělení spolužáci pochopí rychleji.</p></details>
-      <details><summary>Technologie</summary><p>„Navrhni test smazání zkušební nahrávky po chybě připojení.“ Zkus ho na fiktivních datech a zapiš rozdíl mezi očekáváním a výsledkem.</p></details>
-    </div>
-  </section>
-  <section class="end shell">
-    <div><h2>Která role tě bavila víc?</h2><p>Prohlédni si témata a výstupy programu BBA.</p></div>
-    <a class="button button-yellow" href="/#programy">Prozkoumat BBA</a>
-  </section>
+<section aria-labelledby="startup" class="workshop shell" id="ukazka">
+<div class="startup-intro">
+<div class="startup-art"><img alt="Dva studenti zkoušejí pracovní pohovor před telefonem" fetchpriority="high" height="1024" src="/assets/via-startup.webp" width="1536"/></div>
+<div class="startup-copy">
+<p class="eyebrow"><span class="line"></span> VIA 180 · Your First Startup</p>
+<h1 id="startup">Pohovor<br/>nanečisto.</h1>
+<p>Jak odpovíš na otázku „Proč máme vybrat právě tebe?“ Tvoje aplikace Nanečisto umožní studentům nahrát si odpověď a získat zpětnou vazbu od AI.</p>
+<p>Na vývoj máš 180 dní a virtuální milion. Zkus si vést firmu i vyjednat první smlouvu.</p>
+<a class="text-link light" href="#cesta">Jak bude probíhat VIA 180</a>
+</div>
+</div>
+<div class="workbench">
+<div aria-label="Část simulace" class="switch" role="group">
+<button aria-controls="rozpocet" aria-pressed="true" data-task="rozpocet" type="button"><b>BBA</b> Rozpočet</button>
+<button aria-controls="dohoda" aria-pressed="false" data-task="dohoda" type="button"><b>BBA</b> Smlouva</button>
+<button aria-controls="finale" aria-pressed="false" data-task="finale" type="button"><b>Finále</b></button>
+</div>
+<section class="task" id="rozpocet">
+<h2>Jak rozdělíš 1 000 000 Kč?</h2>
+<p>Provoz aplikace na šest měsíců stojí <b>200 000 Kč</b>. Naplánuj vývoj a propagaci tak, aby ti i bez partnera zůstalo <b>100 000 Kč</b> na úpravy po testování.</p>
+<div class="knob">
+<label for="dev">Vývoj prototypu</label><output for="dev" id="devSum"></output>
+<input id="dev" max="750000" min="300000" step="25000" type="range" value="550000"/>
+<div class="limits"><span>300 000 Kč</span><span>750 000 Kč</span></div>
+</div>
+<div class="knob">
+<label for="promo">Propagace</label><output for="promo" id="promoSum"></output>
+<input id="promo" max="350000" min="50000" step="25000" type="range" value="200000"/>
+<div class="limits"><span>50 000 Kč</span><span>350 000 Kč</span></div>
+</div>
+<div aria-atomic="true" aria-live="polite" class="tally">
+<div class="tally-row"><span>Celkové náklady<b id="expenses"></b></span><span id="outcome"><span id="balanceLabel"></span><b id="margin"></b></span></div>
+<p id="advice"></p>
+</div>
+<div class="change-task">
+<button class="text-link" id="restore" type="button">Původní hodnoty</button>
+<button class="button button-dark" data-go="dohoda" type="button">Vyjednat smlouvu</button>
+</div>
+</section>
+<section class="task" hidden="" id="dohoda">
+<h2>Kolik stojí důvěra uživatelů?</h2>
+<p>Technologická firma nabízí <b>250 000 Kč</b> za přístup k nahrávkám z pohovorů. Porovnej dva texty, než se rozhodneš.</p>
+<div class="clues">
+<div><span>Slib v aplikaci</span>„Nahrávku použijeme jen pro tvou zpětnou vazbu. Poté ji smažeme.“</div>
+<div><span>Návrh smlouvy</span>„Partner smí uchovat nahrávky dva roky a trénovat na nich vlastní AI.“</div>
+</div>
+<fieldset class="decision">
+<legend>Co navrhneš svému týmu?</legend>
+<label><input name="choice" type="radio" value="accept"/><span>Podepsat za 250 000 Kč a předat původní nahrávky bez jmen.</span></label>
+<label><input name="choice" type="radio" value="counter"/><span>Nabídnout za 100 000 Kč uměle vytvořené ukázky bez dat uživatelů.</span></label>
+<label><input name="choice" type="radio" value="decline"/><span>Odmítnout nabídku a spustit aplikaci bez partnera.</span></label>
+</fieldset>
+<div aria-atomic="true" aria-live="polite" class="case-result" hidden="" id="case-result">
+<strong id="verdict"></strong><p id="reason"></p>
+</div>
+<div class="change-task">
+<button class="text-link" id="retry" type="button">Zrušit volbu</button>
+<button class="button button-dark" data-go="finale" type="button">Před porotu</button>
+</div>
+</section>
+<section class="task" hidden="" id="finale">
+<h2>Obhájíš svůj plán?</h2>
+<p id="plan"></p>
+<div aria-live="polite" class="tally">
+<div class="tally-row"><span>Výdaje<b id="total"></b></span><span>Od partnera<b id="deal"></b></span><span><span id="resultLabel"></span><b id="result"></b></span></div>
+<p id="finding"></p>
+</div>
+<div class="case-result"><strong>Otázka poroty</strong><p id="question"></p></div>
+<p class="pitch">Zkus odpovědět nahlas za 30 sekund. Použij jedno číslo z rozpočtu a jednu konkrétní větu ze smlouvy.</p>
+<div class="change-task">
+<button class="text-link" data-go="rozpocet" type="button">Upravit rozpočet</button>
+<button class="button button-dark" data-go="dohoda" id="negotiate" type="button">Upravit dohodu</button>
+</div>
+</section>
+<noscript>Pro interaktivní simulaci zapni JavaScript. Při vývoji za 500 000 Kč, propagaci za 200 000 Kč a provozu za 200 000 Kč zbude rezerva 100 000 Kč.</noscript>
+</div>
+</section>
+<p class="shell small-note model-note">Nanečisto je fiktivní startup. Peníze, smlouva i reakce partnera jsou součástí simulace. Žádné peníze se nevyplácejí. Nic nenahráváš a volby zůstávají v prohlížeči.</p>
+<section class="narrow section" id="cesta">
+<p class="eyebrow navy"><span class="line"></span> VIA 180 · plán projektu</p>
+<h2>Od prvního nápadu na pódium v Praze</h2>
+<p class="lead-text">V programu si vybereš vlastní problém. Plánujeme propojit studenty BBA podle zájmů a dovedností. Společně vytvoříte prototyp, každý obhájí svou část.</p>
+<ol class="project-stages">
+<li><div><b>Leden</b><h3>Najdi první uživatele</h3></div><p>Promluv si s pěti lidmi, kterým chceš pomoct. Zjisti, co už vyzkoušeli a proč jim to nestačí. Podle odpovědí si s týmem vyberte jednu funkci, kterou otestujete.</p></li>
+<li><div><b>Únor a březen</b><h3>Postavte prototyp</h3></div><p>V BBA vytvoříš značku, rozpočet a nabídku pro první zákazníky. V rámci obchodního práva navrhneš, jak chránit práci týmu, vyjednáš podmínky s partnerem a prověříš rizika použití AI.</p></li>
+<li><div><b>Duben a květen</b><h3>Nech lidi testovat</h3></div><p>Dej prototyp do rukou prvnímu uživateli. Kde se zastaví? Uprav produkt i podmínky a změnu zaznamenej do <a class="text-link" href="/brozura/#passport">portfolia</a>. V květnu mají přednost školní zkoušky.</p></li>
+<li><div><b>Červen · plánované finále v Praze</b><h3>Přesvědč porotu</h3></div><p>Před odbornou porotou předvedeš prototyp a odpovíš na otázky o penězích i pravidlech. Ukaž, co se po testování změnilo a jak jsi k výsledku přispěl/a. Termín, místo a složení poroty upřesníme.</p></li>
+</ol>
+<div class="ai-lab" id="ai-tym">
+<p class="eyebrow"><span class="line"></span> Tvůj AI tým</p>
+<h2>Pět rolí pro AI. Rozhoduješ ty.</h2>
+<p>Tady jsou ukázky zadání pro plánované asistenty. Přístup k nástrojům připravujeme. Do AI zadávej jen smyšlené příklady bez osobních údajů.</p>
+<details><summary>Strategie</summary><p>„Připrav pět otázek pro někoho, kdo má před prvním pohovorem.“ Vyškrtni ty, které už naznačují odpověď.</p></details>
+<details><summary>Finance</summary><p>„Jak snížit náklady o 50 000 Kč bez omezení testování?“ Návrh přepočítej v simulaci a zvaž, čeho se vzdáš.</p></details>
+<details><summary>Právo a dohody</summary><p>„Najdi rozpor mezi naším slibem a návrhem partnera. Navrhni novou větu do smlouvy.“ Porovnej výsledek s oběma texty a zkontroluj, na které nahrávky se vztahuje.</p></details>
+<details><summary>Marketing</summary><p>„Napiš dvě pozvánky k vyzkoušení prototypu pro maturanty.“ Otestuj, které sdělení spolužáci pochopí rychleji.</p></details>
+<details><summary>Technologie</summary><p>„Navrhni test smazání zkušební nahrávky po chybě připojení.“ Zkus ho na fiktivních datech a zapiš rozdíl mezi očekáváním a výsledkem.</p></details>
+</div>
+</section>
+<section class="end shell">
+<div><h2>Která role tě bavila víc?</h2><p>Prohlédni si témata a výstupy programu BBA.</p></div>
+<a class="button button-yellow" href="/#programy">Prozkoumat BBA</a>
+</section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><a class="brand" href="/"><img class="brand-mark" src="/assets/via-academy.svg" width="222" height="70" alt="VIA Academy"></a><p>VIA Academy s.r.o.<br><a href="https://anetava.github.io/upv/">Pod odborným vedením UPV</a><br>Připravovaný název společnosti<br><a href="mailto:studuj@via.academy">studuj@via.academy</a></p><div><a href="/kompetence/">VIA 13</a><a href="/#stipendia">Stipendia</a><a href="/#kontakt">Kontakt a vedení</a></div></div></footer>
+<footer class="footer"><div class="shell footer-inner"><a class="brand" href="/"><img alt="VIA Academy" class="brand-mark" height="70" src="/assets/via-academy.svg" width="222"/></a><p>VIA Academy<br/><a href="https://anetava.github.io/upv/">Pod odborným vedením UPV</a><br/><a href="mailto:studuj@via.academy">studuj@via.academy</a><br/>Provozovatel · Lauren Media Group s.r.o. · IČO 23202599</p><div><a href="/kompetence/">VIA 13</a><a href="/#stipendia">Stipendia</a><a href="/#kontakt">Kontakt a vedení</a></div></div></footer>
 </body></html>
