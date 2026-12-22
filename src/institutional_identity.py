@@ -1,2 +1,6 @@
-OPERATOR='Vzdělávací projekt – poskytovatel studia bude potvrzen před otevřením přijímání'
+OPERATOR='Lauren Media Group s.r.o.'
+ICO='23202599'
+SEAT='Příčná 1892/4, 110 00 Praha 1 – Nové Město, Česká republika'
+REGISTER='Městský soud v Praze, oddíl C, vložka 422540'
+DATA_BOX='4im4679'
 EMAIL=''
