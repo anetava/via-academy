@@ -1,2 +1,2 @@
-# ahead-academy-public
-ahead-academy
+# School Leadership Institute
+Samostatná statická akademická prezentace. Publikační adresář: `dist`.
